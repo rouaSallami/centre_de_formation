@@ -1,0 +1,57 @@
+:root{
+
+/* Red Palette */
+
+--red-dark:#7f1d1d;
+--red-main:#b91c1c;
+--red-soft:#ef4444;
+--red-light:#f87171;
+--red-bg:#fee2e2;
+
+/* neutral colors */
+
+--dark:#1e293b;
+--gray:#64748b;
+--light:#f8fafc;
+
+}
+
+
+.card-red-dark{
+background:var(--red-dark);
+color:white;
+}
+
+.card-red-main{
+background:var(--red-main);
+color:white;
+}
+
+.card-red-soft{
+background:var(--red-soft);
+color:white;
+}
+
+.card-red-light{
+background:var(--red-light);
+color:white;
+}
+
+.card-red-bg{
+background:var(--red-bg);
+color:var(--red-dark);
+}
+
+
+.card{
+    border-radius: 16px;
+}
+
+.card .card-title{
+    font-size: 1.1rem;
+}
+
+.card .card-text{
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
